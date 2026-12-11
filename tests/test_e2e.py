@@ -19,6 +19,7 @@ os.environ.setdefault("SECRET_KEY", "test-secret-key-not-for-production")
 # One worker makes a solve reproducible, which is what lets these tests assert
 # on the rota itself rather than only on its score.
 os.environ.setdefault("SOLVER_WORKERS", "1")
+os.environ.setdefault("ENVIRONMENT", "development")
 
 from app.db import Base, engine  # noqa: E402
 from app.main import app  # noqa: E402
