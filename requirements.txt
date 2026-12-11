@@ -12,3 +12,4 @@ python-multipart
 email-validator
 ortools
 weasyprint
+httpx2
